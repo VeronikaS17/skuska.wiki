@@ -1,4 +1,4 @@
-# Procesy zavedené u nás vo firme 
+# Procesy zavedené v našej firme 
 ## *TB*
 Jediné z procesov, ktoré sa mi podarilo vypátrať boli **Iterácie**
 
