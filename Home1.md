@@ -1,5 +1,5 @@
 # Procesy zavedené u nás vo firme 
-## *Tatrabanka*
+## *TB*
 Jediné z procesov, ktoré sa mi podarilo vypátrať boli **Iterácie**
 
 Kolega Jožko mi ako projektový manažér načrtol:
